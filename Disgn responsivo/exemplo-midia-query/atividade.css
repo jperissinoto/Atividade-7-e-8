@@ -1,0 +1,157 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+header{
+    background:#0077ff;
+    color:white;
+    padding:20px;
+}
+
+.menu{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.menu ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+
+.container{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:50px;
+    gap:40px;
+}
+
+.texto{
+    width:50%;
+}
+
+.texto h1{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.texto p{
+    font-size:18px;
+    line-height:1.6;
+}
+
+
+.imagem{
+    width:50%;
+}
+
+.imagem img{
+    width:100%;
+    border-radius:20px;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    background:#0077ff;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#0055cc;
+}
+
+/* =========================
+TABLET
+========================= */
+
+@media(max-width:992px){
+
+    .container{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .texto{
+        width:100%;
+    }
+
+    .imagem{
+        width:80%;
+    }
+
+    .texto h1{
+        font-size:34px;
+    }
+
+    .texto p{
+        font-size:20px;
+    }
+}
+
+/* =========================
+SMARTPHONE
+========================= */
+
+@media(max-width:600px){
+
+    /* ESCONDE IMAGEM */
+
+    .imagem{
+        display:none;
+    }
+
+    /* MENU EM COLUNA */
+
+    .menu{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .menu ul{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    /* AJUSTA CONTAINER */
+
+    .container{
+        padding:20px;
+    }
+
+    /* AUMENTA FONTES */
+
+    .texto h1{
+        font-size:30px;
+    }
+
+    .texto p{
+        font-size:18px;
+    }
+
+    /* BOTÃO LARGURA TOTAL */
+
+    button{
+        width:100%;
+        font-size:18px;
+    }
+}
